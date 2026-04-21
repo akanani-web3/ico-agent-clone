@@ -1,0 +1,14 @@
+<footer class="footer" id="footer">
+  <div class="footer__inner">
+
+    <div class="footer__links-bar">
+      <span class="footer__copyright">{{ 'footer_navigation.copyright' | translate }}</span>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        @for (item of items; track item.title) {
+        <a class="footer__nav-link" href="{{ item.link }}">{{item.title | translate }}</a>
+        }
+      </nav>
+    </div>
+
+  </div>
+</footer>

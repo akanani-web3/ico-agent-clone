@@ -1,0 +1,6 @@
+# All web crawlers are allowed to access the entire site
+User-agent: *
+Allow: /assets/
+
+# Specify the location of the sitemap
+Sitemap: https://ico-boilerplate.dev/sitemap.xml

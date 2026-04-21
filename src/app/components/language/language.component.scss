@@ -1,0 +1,22 @@
+@use 'responsive';
+
+.desclaimer-iframe {
+  position: fixed;
+  width: 604px;
+  min-height: 220px;
+  border: none;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+
+  @include responsive.md-down {
+    width: 100vw;
+    height: auto;
+    min-height: 220px;
+  }
+
+  @include responsive.sm-down {
+    height: auto;
+    min-height: 130px;
+  }
+}

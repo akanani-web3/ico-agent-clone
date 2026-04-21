@@ -1,0 +1,18 @@
+@use 'variables';
+@use 'responsive';
+
+
+.banner {
+  background: variables.$presale-bg-page;
+  // Account for 64px fixed header
+  padding-top: calc(variables.$presale-header-height + variables.$presale-section-padding-y);
+  padding-bottom: variables.$presale-section-padding-y;
+
+  @include responsive.lg-down {
+    padding-top: calc(variables.$presale-header-height + 20px);
+  }
+
+  @include responsive.sm-down {
+    padding-top: calc(variables.$presale-header-height + 12px);
+  }
+}

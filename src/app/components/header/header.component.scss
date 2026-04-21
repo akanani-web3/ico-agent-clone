@@ -1,0 +1,131 @@
+@use 'variables';
+@use 'responsive';
+
+.header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 5;
+  padding: 12px 0;
+  background: rgba(variables.$tertiary, 0.6);
+
+  &.scrolled {
+    top: 0;
+    background: variables.$tertiary;
+    box-shadow:
+      0 4px 8px 0 rgb(0 0 0 / 0%),
+      0 6px 20px 0 rgb(0 0 0 / 12%);
+  }
+
+  @include responsive.sm-down {
+    top: 0;
+    padding: 12px;
+  }
+
+  a {
+    padding: 10px 5px;
+    color: variables.$white;
+    cursor: pointer;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-weight: 900;
+    letter-spacing: 1px;
+    font-family: variables.$font-family-secondary;
+    font-size: 16px;
+    margin: 0 7px;
+
+    @include responsive.sm-down {
+      margin: 0;
+    }
+
+    &.active,
+    &:hover {
+      color: variables.$primary;
+    }
+  }
+
+  .language {
+    @include responsive.sm-down {
+      width: 100%;
+      border: 1px solid variables.$black;
+      padding: 10px;
+      border-radius: 0;
+    }
+  }
+
+  .dropdown-menu.show {
+    margin-top: 15px;
+
+    @include responsive.sm-down {
+      margin-top: 3px;
+      width: 100%;
+      border: 0;
+      border-radius: 0;
+    }
+  }
+
+  .social-wrap {
+    a {
+      border-bottom: unset !important;
+      width: unset !important;
+    }
+  }
+
+  .letter-spacing-0 {
+    letter-spacing: normal;
+  }
+
+  .menu-overlay {
+    background: rgb(0 0 0 / 75%);
+    position: fixed;
+    width: 100%;
+    height: calc(100vh - 73px);
+    top: 73px;
+    left: 0;
+    display: flex;
+    justify-content: flex-end;
+
+    .sub-menu {
+      height: 100vh;
+      background: variables.$primary;
+      width: 100%;
+      padding: 20px;
+      position: relative;
+      transition: right 0.5s;
+      right: -100%;
+      top: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+
+      a {
+        width: 100%;
+        margin-bottom: 20px;
+        cursor: pointer;
+        border-bottom: 1px solid #ffffff59;
+        text-decoration: none;
+        color: variables.$black;
+        text-transform: uppercase;
+        font-size: 17px;
+
+        &.active,
+        &:hover {
+          color: variables.$black;
+        }
+
+        &.lang-link {
+          border-bottom: 0;
+        }
+      }
+
+      &.open {
+        right: 0;
+
+        a {
+          opacity: 1;
+          color: variables.$white;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+@mixin mini-down {
+  @media screen and (max-width: 300px) {
+    @content;
+  }
+}
+@mixin min-down {
+  @media screen and (max-width: 360px) {
+    @content;
+  }
+}
+@mixin xs-down {
+  @media screen and (max-width: 410px) {
+    @content;
+  }
+}
+@mixin sm-down {
+  @media screen and (max-width: 576px) {
+    @content;
+  }
+}
+@mixin md-down {
+  @media screen and (max-width: 768px) {
+    @content;
+  }
+}
+@mixin lg-down {
+  @media screen and (max-width: 1024px) {
+    @content;
+  }
+}
+@mixin sim-down {
+  @media screen and (max-width: 1300px) {
+    @content;
+  }
+}
+@mixin xl-down {
+  @media screen and (max-width: 1399px) {
+    @content;
+  }
+}
+@mixin xxl-down {
+  @media screen and (max-width: 1499px) {
+    @content;
+  }
+}
+@mixin fifteen-down {
+  @media screen and (max-width: 1520px) {
+    @content;
+  }
+}
+@mixin sixteen-down {
+  @media screen and (max-width: 1600px) {
+    @content;
+  }
+}
+@mixin xxxl-down {
+  @media screen and (max-width: 2199px) {
+    @content;
+  }
+}

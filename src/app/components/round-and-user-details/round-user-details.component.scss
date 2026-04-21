@@ -1,0 +1,91 @@
+@use 'variables';
+@use 'responsive';
+
+.counter {
+  .time-card {
+    min-width: 78px;
+    padding: 10px;
+    display: flex;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.44);
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+    .value {
+      font-size: 21px;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .indicator {
+      font-size: 12px;
+      line-height: 20px;
+      font-weight: 400;
+    }
+  }
+}
+
+.communtiy {
+  font-family: variables.$font-family-primary;
+}
+
+.btn-secondary {
+  min-height: 45px;
+}
+
+.progress {
+  width: 90%;
+  border-radius: 18px;
+  height: 24px;
+  border: 1px solid variables.$light;
+  background: transparent;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+
+  @include responsive.sm-down {
+    width: 100%;
+  }
+
+  .status {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    font-size: 12px;
+    text-align: center;
+    line-height: 24px;
+    z-index: 1;
+    color: variables.$light;
+  }
+
+  .bar {
+    border-radius: 20px;
+    background: linear-gradient(270deg, #860303 2.87%, #240000 123.34%);
+  }
+}
+
+.hand-top {
+  position: absolute;
+  right: -60px;
+  top: -70px;
+  width: 112px;
+  transform: rotate(15deg);
+  z-index: 1;
+}
+
+.hand-bottom {
+  position: absolute;
+  right: -27px;
+  bottom: -26px;
+  width: 82px;
+
+  transform: rotate(0deg);
+  z-index: 1;
+}
+
+a {
+  // border-bottom: 1px solid $secondary;
+  color: variables.$light;
+  max-width: 220px;
+}

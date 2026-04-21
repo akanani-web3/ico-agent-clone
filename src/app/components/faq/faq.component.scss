@@ -1,0 +1,74 @@
+@use 'variables';
+@use 'responsive';
+
+.faq {
+  background: variables.$primary;
+  padding: 50px 100px;
+  text-align: center;
+  position: relative;
+
+  @include responsive.sm-down {
+    padding: 20px 0px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .faq-wrapper {
+    ::ng-deep {
+      .panel {
+        max-width: 100%;
+        background: transparent;
+        margin-bottom: 17px;
+        border: none;
+      }
+
+      .card {
+        .card-header {
+          background-color: variables.$tertiary;
+          border: 1px solid variables.$secondary;
+          color: variables.$primary;
+          padding: 20px;
+          border-radius: 10px;
+          @include responsive.md-down {
+            padding: 22px 15px 20px 18px;
+          }
+        }
+
+        .card-body {
+          padding: 0px;
+          width: 98%;
+          margin: 0 auto;
+
+          .para {
+            color: rgba(255, 255, 255, 0.8) !important;
+            font-weight: 400 !important;
+            background-color: variables.$black;
+            border: 1px solid variables.$secondary;
+            border-radius: 0px 0px 16px 16px;
+            padding: 16px;
+            border-top: 0;
+            font-size: 16px !important;
+            text-align: left;
+            a {
+              color: rgba(255, 255, 255, 0.8) !important;
+              text-decoration: underline;
+            }
+          }
+
+          span {
+            display: inline-block;
+          }
+        }
+      }
+    }
+
+    .panel-open {
+      transition: 0.5s;
+      .icon {
+        // background-color: $primary !important;
+        transform: rotate(-180deg);
+      }
+    }
+  }
+}

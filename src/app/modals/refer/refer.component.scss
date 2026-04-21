@@ -1,0 +1,7 @@
+@use 'variables';
+.hide-overflow {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  word-break: break-all;
+  overflow: hidden;
+}

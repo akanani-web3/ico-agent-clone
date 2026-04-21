@@ -1,0 +1,227 @@
+@use "sass:list";
+// colors
+$primary: #463d96 !default;
+$secondary: #6d92d6 !default;
+$tertiary: #32293d !default;
+
+$danger: #cf1e0e !default;
+$warning: #9e9626 !default;
+$success: #0e9b09 !default;
+
+$black: #000000 !default;
+$white: #ffffff !default;
+$light: #eaeaea !default;
+$grey: #8d8080 !default;
+$light-grey: #a6a6a6 !default;
+
+// theme colorsrgba(0, 0, 0, 0.60)
+$theme-colors: (
+  'primary': $primary,
+  'secondary': $secondary,
+  'tertiary': $tertiary,
+
+  'danger': $danger,
+  'warning': $warning,
+  'success': $success,
+
+  'black': $black,
+  'white': $white,
+  'light': $light,
+  'grey': $grey,
+  'light-grey': $light-grey,
+) !default;
+
+// font size
+$h1-font-size: 2.5rem !default;
+$h2-font-size: 2rem !default;
+$h3-font-size: 1.75rem !default;
+$h4-font-size: 1.25rem !default;
+$h5-font-size: 1.125rem !default;
+$h6-font-size: 1rem !default;
+$font-size-sm: 0.875rem !default;
+$font-size-xs: 0.75rem !default;
+$font-sizes: (
+  1: $h1-font-size,
+  2: $h2-font-size,
+  3: $h3-font-size,
+  4: $h4-font-size,
+  5: $h5-font-size,
+  6: $h6-font-size,
+  7: $font-size-sm,
+  8: $font-size-xs,
+) !default;
+
+// font weight
+$font-weight-lighter: 200 !default;
+$font-weight-light: 300 !default;
+$font-weight-regular: 400 !default;
+$font-weight-medium: 500 !default;
+$font-weight-semibold: 600 !default;
+$font-weight-bold: 700 !default;
+$font-weight-bolder: 800 !default;
+
+// spacing
+$spacer: 1rem;
+$headerHt: 125px;
+
+// container width
+$container-max-width: 1440px;
+
+// border radius
+$border-radius: $spacer * 0.3 !default;
+$border-radius-sm: $spacer * 0.4 !default;
+$border-radius-lg: $spacer * 0.5 !default;
+$border-radius-xl: $spacer !default;
+$border-radius-pill: $spacer * 50 !default;
+
+// Fonts
+$font-family-primary: 'Poppins', sans-serif !default;
+$font-family-secondary: 'Inter', sans-serif !default;
+$font-family-tertiary: 'Roboto', sans-serif !default;
+$font-family-notifiation: 'SF Pro Display', 'Arial', sans-serif !default;
+
+$font-size-base: 1rem !default;
+$font-size-sm: 0.875rem !default;
+$font-size-lg: 1.125rem !default;
+$font-size-xl: 1.5rem !default;
+$line-height-base: 1.4;
+$font-weight-base: $font-weight-regular !default;
+
+// transition
+$transition: all 0.25s ease-in-out;
+
+// breakpoints
+$grid-breakpoints: (
+  xxs: 0,
+  mini: 301px,
+  min: 361px,
+  xs: 411px,
+  sm: 577px,
+  md: 769px,
+  lg: 1025px,
+  2g: 1270px,
+  3g: 1360px,
+  xl: 1440px,
+  xxl: 1520px,
+  xxxl: 1800px,
+  xxxxl: 2200px,
+) !default;
+
+// Forms
+$input-padding-y: $spacer * 0.875 !default;
+$input-padding-x: $spacer !default;
+$input-font-family: $font-family-primary !default;
+$input-font-size: $h5-font-size !default;
+$input-line-height: 1.2 !default;
+$input-disabled-bg: $grey !default;
+$input-focus-bg: $grey !default;
+$input-focus-border-color: $grey !default;
+$input-focus-box-shadow: none !default;
+$input-color: $white !default;
+$input-focus-color: $input-color !default;
+$input-border-width: 1px !default;
+$input-box-shadow: none !default;
+$input-placeholder-color: $grey !default;
+$input-plaintext-color: $secondary !default;
+$input-height-border: 1px !default;
+$input-height-inner: add($input-line-height * 1em, $input-padding-y * 2) !default;
+$input-height-inner-half: add($input-line-height * 0.5em, $input-padding-y) !default;
+$input-height-inner-quarter: add($input-line-height * 0.25em, $input-padding-y * 0.5) !default;
+$input-height: add($input-line-height * 1em, add($input-padding-y * 2, $input-height-border, false)) !default;
+$input-border-radius: $border-radius-sm !default;
+
+// btn
+$btn-padding-y: $spacer * 0.75 !default;
+$btn-padding-x: $spacer * 1 !default;
+$btn-border-radius: 999px !default;
+$btn-border-width: 2px !default;
+
+// box shaadow
+$box-shadow-xs: 0px 2px 5px rgba(72, 101, 129, 0.1) !default;
+$box-shadow-sm:
+  0px 4px 10px rgba(71, 163, 243, 0.15),
+  0px 2px 11px rgba(163, 183, 236, 0.21) !default;
+$box-shadow-md:
+  0px 4px 46px rgba(71, 163, 243, 0.15),
+  0px 2px 11px rgba(163, 183, 236, 0.21) !default;
+$box-shadow-lg:
+  0px 4px 91px rgba(255, 139, 91, 0.15),
+  0px 2px 50px rgba(107, 31, 0, 0.06) !default;
+$box-shadow-xl:
+  0px 8px 100px rgba(72, 101, 129, 0.15),
+  0px 4px 45px rgba(72, 101, 129, 0.08) !default;
+
+// MetaWin Token Presale — extracted from Figma claude-agent node (2026-04-09)
+$font-family-manrope: 'Manrope', sans-serif !default;
+
+// Presale layout constants
+$presale-container-max-width: 1360px !default;
+$presale-section-gap: 40px !default;       // gap between major sections
+$presale-card-gap: 20px !default;          // gap between cards within a section
+$presale-card-pad: 20px !default;          // card internal padding
+$presale-section-padding-y: 40px !default;
+$presale-gutter-lg: 40px !default;
+$presale-gutter-md: 24px !default;
+$presale-gutter-sm: 16px !default;
+$presale-header-height: 64px !default;
+
+// Presale colors — verified against Figma claude-agent 2026-04-09
+// Backgrounds
+$presale-bg: #0f1015 !default;            // primary section / card background
+$presale-bg-page: #191d26 !default;       // page / widget surface background
+$presale-bg-deep: #04081f !default;       // deep gradient stop
+$presale-near-black: #010202 !default;    // deepest overlay
+
+// Brand
+$presale-blue: #1475e1 !default;          // CTAs, active states, section badges
+$presale-cyan: #00d1ff !default;          // logo polygon accent
+$presale-dark-blue: #12437b !default;     // secondary gradient stop
+
+// Text
+$presale-text-primary: #ffffff !default;
+$presale-muted: #b1bad3 !default;         // body / muted text
+$presale-text-secondary: #90a0b5 !default;// footer links, very muted
+
+// Dividers / borders
+$presale-surface: #191d26 !default;       // kept for legacy usage (= bg-page)
+$presale-border: #242730 !default;        // card stroke / divider color
+
+// Status / category dots
+$presale-green: #29cd62 !default;         // "Presale Is Live" badge
+$presale-green-alt: #17c36b !default;     // pie slice
+$presale-teal: #17c0c3 !default;          // treasury category dot
+$presale-gold: #c38f17 !default;          // liquidity category dot
+$presale-gold-warning: #cd9e29 !default;  // warning notice border / text
+$presale-red: #fb4545 !default;           // community airdrop dot
+$presale-pink: #f65aff !default;          // growth category dot
+$presale-yellow: #f4ff20 !default;        // exchange listing dot
+$presale-purple: #5f00cc !default;        // prizes category dot
+
+// Border radii — from Figma
+$presale-radius-xs: 4px !default;         // badges, small buttons
+$presale-radius-sm: 6px !default;         // benefit card image containers
+$presale-radius-md: 8px !default;         // cards, warning boxes
+$presale-radius-lg: 12px !default;        // presale section, countdown blocks
+$presale-radius-pill: 9999px !default;    // pill badges
+
+// Presale gradients — verified against Figma claude-agent 2026-04-09
+// Radial used as background for benefit cards / hero
+$presale-gradient-green: radial-gradient(ellipse at center, #000515 0%, #00c56c 100%) !default;
+$presale-gradient-sunset: linear-gradient(135deg, #ab492b 0%, #5c006d 100%) !default;
+$presale-gradient-navy: radial-gradient(ellipse at 30% 50%, #021d7e 0%, transparent 100%) !default;
+// Linear card / section backgrounds
+$presale-gradient-surface: linear-gradient(135deg, #2b3a57 51%, #0f1115 98%) !default;
+$presale-gradient-silver: radial-gradient(ellipse at center, #707074 0%, #ffffff 85%) !default;
+$presale-gradient-dark: linear-gradient(135deg, #556b96 0%, #0f1015 100%) !default;
+// Image overlay — fades bottom of a background image to dark
+$presale-gradient-overlay: linear-gradient(to bottom, transparent 0%, #030512 100%) !default;
+
+// object style
+$modal-backdrop-bg: $secondary;
+$object-size-start: 5;
+$object-size-end: 1000;
+$object-sizes: '';
+@for $i from $object-size-start + 5 through $object-size-end {
+  $object-sizes: list.append($object-sizes, $i, comma);
+  $object-sizes: list.set-nth($object-sizes, 1, $object-size-start);
+}

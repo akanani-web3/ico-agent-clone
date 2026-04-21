@@ -1,0 +1,10 @@
+// Google Fonts — Inter (body), Manrope (countdown), Poppins (badge chips)
+// Loaded via @import so they resolve during SSR stylesheet processing
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&family=Poppins:wght@600&display=swap');
+
+@font-face {
+  font-family: 'SF Pro Display';
+  src: url('../fonts/SF-Pro-Display.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}

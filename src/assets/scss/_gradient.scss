@@ -1,0 +1,103 @@
+// Gradient mixins and utility classes
+// All values extracted from Figma claude-agent node (2026-04-09)
+
+@use 'variables';
+
+// ─── Mixins ──────────────────────────────────────────────────────────────────
+
+// Legacy — gradient border for generic cards
+@mixin gradient-border {
+  inset: 0;
+  padding: 1px;
+  border-radius: 12px;
+  background: linear-gradient(to right, $primary, $secondary);
+  -webkit-mask:
+    linear-gradient($white 0 0) content-box,
+    linear-gradient($white 0 0);
+  mask:
+    linear-gradient($white 0 0) content-box,
+    linear-gradient($white 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+// Legacy — gradient text
+@mixin gradient-text {
+  background: -webkit-linear-gradient($primary, $secondary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+// Presale — dashed warning border (gold, used on notice boxes)
+@mixin presale-warning-border {
+  border: 2px dashed variables.$presale-gold-warning;
+  background-color: rgba(variables.$presale-gold-warning, 0.2);
+  border-radius: variables.$presale-radius-md;
+}
+
+// Presale — blue badge chip (section label pills)
+@mixin presale-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 20px;
+  background-color: rgba(variables.$presale-blue, 0.2);
+  border-radius: variables.$presale-radius-xs;
+  color: variables.$presale-blue;
+  font-family: variables.$font-family-secondary; // Poppins
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+// Presale — green live badge
+@mixin presale-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background-color: rgba($presale-green, 0.2);
+  border-radius: $presale-radius-xs;
+  color: $presale-green;
+  font-family: $font-family-secondary; // Poppins
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+// ─── Utility classes ─────────────────────────────────────────────────────────
+
+// Benefit card image backgrounds
+.bg-gradient-green {
+  background: variables.$presale-gradient-green;
+}
+
+.bg-gradient-sunset {
+  background: variables.$presale-gradient-sunset;
+}
+
+// Hero / banner right-side radial
+.bg-gradient-navy {
+  background: variables.$presale-gradient-navy;
+}
+
+// Competition cards, surface cards
+.bg-gradient-surface {
+  background: variables.$presale-gradient-surface;
+}
+
+// Pie chart inner vector
+.bg-gradient-silver {
+  background: variables.$presale-gradient-silver;
+}
+
+// Dark directional card bg
+.bg-gradient-dark {
+  background: variables.$presale-gradient-dark;
+}
+
+// Image fade-to-dark overlay (position: absolute, full-bleed)
+.bg-gradient-overlay {
+  background: variables.$presale-gradient-overlay;
+}

@@ -1,0 +1,124 @@
+@use "variables";
+@use "responsive";
+
+.staking {
+  padding: 120px 0 100px 0;
+  background: variables.$tertiary url("/assets/images/png/banner-desktop.jpg") no-repeat 50% 0/100%;
+  background-size: cover;
+
+  @include responsive.sm-down {
+    padding: 100px 10px 50px;
+    background: variables.$tertiary url("/assets/images/png/banner-mobile.jpg") no-repeat 50% 0/100%;
+    background-size: 100%;
+  }
+
+  .box-wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    @include responsive.sm-down {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  .box {
+    padding: 20px;
+    // flex-direction: column;
+    // align-items: flex-start;
+    // justify-content: space-between;
+    border-radius: 10px;
+    border: 1px solid variables.$secondary;
+    background: #000000a8;
+    // color: $white;
+    box-shadow: 0px 0px 2px 0px variables.$white;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    @include responsive.sm-down {
+      max-width: unset;
+    }
+
+    // sup {
+    //   vertical-align: super;
+    // }
+
+    // h2 {
+    //   color: $secondary;
+    //   font-weight: 700;
+
+    //   span {
+    //     color: $secondary;
+    //   }
+    // }
+
+    .title {
+      font-size: 16px;
+      color: variables.$white;
+    }
+
+    .value {
+      font-size: 18px;
+      font-weight: 600;
+      color: variables.$white;
+      padding-top: 5px;
+    }
+
+    .coin {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    ul {
+      li {
+        color: variables.$white;
+        font-size: 10px;
+        // font-style: normal;
+        // font-weight: 500;
+        list-style: none;
+        margin-bottom: 3px;
+        display: flex;
+        align-items: baseline;
+      }
+    }
+  }
+
+  .chart-wrapper {
+    border: 1px solid variables.$secondary;
+    background: #000000a8;
+    border-radius: 20px;
+    box-shadow: 0px 0px 2px 0px variables.$white;
+    min-height: 431px;
+
+    // .calendar .right {
+    //   display: none;
+    // }
+
+    .graph-parent {
+      height: 450px;
+      width: 900px;
+    }
+
+    h4 {
+      color: variables.$white;
+      font-size: 18px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    ngx-charts-bar-vertical {
+      fill: variables.$white !important;
+    }
+  }
+}
+
+.success-msg {
+  color: #22282d;
+  font-size: 16px;
+}
+
+.modal-body {
+  min-height: auto !important;
+}

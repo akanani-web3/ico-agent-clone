@@ -1,0 +1,75 @@
+@use 'variables';
+@use 'responsive';
+
+.footer {
+  background-color: variables.$presale-near-black;
+  padding-bottom: 40px;
+
+  @include responsive.sm-down {
+    padding-bottom: 24px;
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding-top: 60px;
+
+    @include responsive.sm-down {
+      padding-top: 40px;
+      gap: 24px;
+    }
+  }
+
+  &__links-bar {
+    width: 100%;
+    max-width: variables.$presale-container-max-width;
+    margin-inline: auto;
+    padding-inline: variables.$presale-gutter-lg;
+    border-top: 1px solid #242730;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    @include responsive.lg-down {
+      padding-inline: variables.$presale-gutter-md;
+    }
+
+    @include responsive.sm-down {
+      padding-inline: variables.$presale-gutter-sm;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  // Figma: Inter 18px w400 white
+  &__copyright {
+    font-family: variables.$font-family-secondary;
+    font-size: 18px;
+    font-weight: variables.$font-weight-regular;
+    color: variables.$presale-text-primary;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  // Figma: Inter 16px w600 #90a0b5
+  &__nav-link {
+    font-family: variables.$font-family-secondary;
+    font-size: 16px;
+    font-weight: variables.$font-weight-semibold;
+    color: variables.$presale-text-secondary;
+    text-decoration: none;
+
+    &:hover {
+      color: variables.$white;
+    }
+  }
+}
